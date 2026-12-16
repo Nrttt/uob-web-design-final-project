@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="topbar">
+  <header class="topbar" id="topbar">
     <div class="container topbar-row">
       <a class="brand" href="index.html">
         <img src="images/logo.svg" alt="شعار هيئة البحث العلمي" width="50" height="50">
@@ -27,8 +27,9 @@
     </div>
   </header>
   <main>
-    <section class="banner">
-      <div class="container">
+    <section class="banner photo-section banner-contact">
+      <div class="shade"></div>
+      <div class="container banner-content">
         <p class="label label-light">تواصل معنا</p>
         <h1>يسعدنا أن نسمع منك</h1>
         <p class="lead">لديك سؤال عن مراكزنا أو بحوثنا أو فرص التعاون؟ أرسل لنا رسالة أو اتصل بنا مباشرة.</p>
@@ -42,22 +43,31 @@
           <div class="field" id="name-field">
             <label for="name">الاسم الكامل</label>
             <input type="text" id="name" name="name" placeholder="علي حسين" maxlength="50" autocomplete="name">
-            <small class="error" id="name-error"></small>
+            <div class="field-info">
+              <small class="error" id="name-error"></small>
+            </div>
           </div>
           <div class="field" id="email-field">
             <label for="email">البريد الإلكتروني</label>
             <input type="email" id="email" name="email" placeholder="ali.hussein@example.com" maxlength="80" autocomplete="email" dir="ltr">
-            <small class="error" id="email-error"></small>
+            <div class="field-info">
+              <small class="error" id="email-error"></small>
+            </div>
           </div>
           <div class="field" id="subject-field">
             <label for="subject">الموضوع</label>
             <input type="text" id="subject" name="subject" placeholder="تعاون بحثي" maxlength="100">
-            <small class="error" id="subject-error"></small>
+            <div class="field-info">
+              <small class="error" id="subject-error"></small>
+            </div>
           </div>
           <div class="field" id="message-field">
             <label for="message">الرسالة</label>
             <textarea id="message" name="message" rows="6" maxlength="1000" placeholder="اكتب رسالتك هنا"></textarea>
-            <small class="error" id="message-error"></small>
+            <div class="field-info">
+              <small class="error" id="message-error"></small>
+              <small class="count" id="message-count" dir="ltr">0 / 1000</small>
+            </div>
           </div>
           <button class="btn btn-navy" type="submit">إرسال الرسالة</button>
           <p class="success" id="success"></p>
@@ -76,6 +86,32 @@
           </dl>
           <a class="btn btn-gold" href="https://www.google.com/maps/search/Scientific+Research+Commission+Al-Jadriya+Baghdad" target="_blank" rel="noopener">الموقع على خرائط Google</a>
         </aside>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container narrow">
+        <div class="section-head">
+          <p class="label">الأسئلة الشائعة</p>
+          <h2>إجابات سريعة</h2>
+        </div>
+        <div class="faq" id="faq">
+          <div class="faq-item">
+            <button class="faq-question" type="button">أين يقع مقر هيئة البحث العلمي؟<span class="faq-sign">+</span></button>
+            <p class="faq-answer">يقع مقر الهيئة في منطقة الجادرية في العاصمة بغداد، ويمكن الوصول إليه عبر زر خرائط Google في معلومات التواصل.</p>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button">ما المجالات التي تعمل فيها مراكز الهيئة؟<span class="faq-sign">+</span></button>
+            <p class="faq-answer">تضم الهيئة تسعة مراكز بحثية تغطي البيئة والطاقة، والمعلومات والاتصالات، والزراعة، والفضاء، والمواد، والطب، وعلم النفس، والدراسات الاستراتيجية والقانونية، وإدارة المخلفات.</p>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button">هل تتعاون الهيئة مع الجامعات الأهلية؟<span class="faq-sign">+</span></button>
+            <p class="faq-answer">نعم، وقّعت الهيئة اتفاقيات تعاون مع جامعات حكومية وأهلية، منها جامعة المستقبل وجامعة جابر بن حيان وجامعة المعارف.</p>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button">كيف أقترح فكرة بحثية أو شراكة؟<span class="faq-sign">+</span></button>
+            <p class="faq-answer">أرسل لنا رسالة عبر النموذج في هذه الصفحة واختر عنواناً واضحاً لموضوعك، أو اتصل بنا مباشرة على رقم الهاتف.</p>
+          </div>
+        </div>
       </div>
     </section>
   </main>
@@ -105,8 +141,12 @@
         </ul>
       </div>
     </div>
-    <p class="footer-note">&copy; 2026 مشروع مادة تصميم صفحات الويب، جامعة بابل. الموقع الرسمي للهيئة: src.edu.iq</p>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 مشروع مادة تصميم صفحات الويب، جامعة بابل. الموقع الرسمي للهيئة: src.edu.iq</p>
+      <p>الصور من <a href="https://github.com/Nrttt/uob-web-design-final-project#image-credits" target="_blank" rel="noopener">Wikimedia Commons</a> بتراخيص حرة</p>
+    </div>
   </footer>
+  <a class="to-top" id="to-top" href="#top" title="العودة إلى أعلى الصفحة">&uarr;</a>
   <script src="js/script.js"></script>
 </body>
 </html>

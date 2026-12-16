@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="topbar">
+  <header class="topbar" id="topbar">
     <div class="container topbar-row">
       <a class="brand" href="index.html">
         <img src="images/logo.svg" alt="شعار هيئة البحث العلمي" width="50" height="50">
@@ -27,8 +27,9 @@
     </div>
   </header>
   <main>
-    <section class="banner">
-      <div class="container">
+    <section class="banner photo-section banner-about">
+      <div class="shade"></div>
+      <div class="container banner-content">
         <p class="label label-light">من نحن</p>
         <h1>عن هيئة البحث العلمي</h1>
         <p class="lead">بيت وطني للبحث العلمي، تابع لوزارة التعليم العالي والبحث العلمي في جمهورية العراق.</p>
@@ -43,7 +44,7 @@
           <p>ومن خلال مراكزها المتخصصة، تعمل الهيئة مع الجامعات العراقية والجهات الحكومية والشركاء الآخرين في مجالات تمتد من المياه والطاقة إلى الزراعة والطب وعلوم الفضاء.</p>
         </div>
         <div class="split-image">
-          <img src="images/research.svg" alt="رسم توضيحي لمبنى بحثي بألواح شمسية قرب نهر دجلة وأشجار النخيل" width="520" height="380">
+          <img src="images/about-lab.jpg" alt="باحثة تنظر عبر المجهر داخل مختبر" width="1000" height="760">
           <span class="badge">الجادرية، بغداد</span>
         </div>
       </div>
@@ -75,6 +76,33 @@
       </div>
     </section>
     <section class="section soft">
+      <div class="container">
+        <div class="section-head">
+          <p class="label">معرض الصور</p>
+          <h2>من داخل المختبرات</h2>
+          <p>مرّر المؤشر على أي صورة صغيرة أو اضغط عليها لعرضها بحجم كبير.</p>
+        </div>
+        <figure class="gallery-main">
+          <img id="gallery-photo" src="images/gallery-microscope.jpg" alt="باحثة تفحص عينة بالمجهر الإلكتروني الماسح" width="1200" height="800">
+          <figcaption id="gallery-caption">باحثة تفحص عينة بالمجهر الإلكتروني الماسح</figcaption>
+        </figure>
+        <div class="thumbs" id="thumbs">
+          <button class="thumb active" type="button">
+            <img src="images/gallery-microscope.jpg" alt="باحثة تفحص عينة بالمجهر الإلكتروني الماسح" width="300" height="200">
+          </button>
+          <button class="thumb" type="button">
+            <img src="images/gallery-glassware.jpg" alt="أدوات زجاجية ومحاليل ملونة في مختبر الكيمياء" width="300" height="200">
+          </button>
+          <button class="thumb" type="button">
+            <img src="images/gallery-lenses.jpg" alt="عدسات مجهر ضوئي جاهز لفحص العينات" width="300" height="200">
+          </button>
+          <button class="thumb" type="button">
+            <img src="images/gallery-equipment.jpg" alt="مجهر وأنابيب اختبار ودوارق على طاولة المختبر" width="300" height="200">
+          </button>
+        </div>
+      </div>
+    </section>
+    <section class="section">
       <div class="container">
         <div class="section-head">
           <p class="label">هيكلنا</p>
@@ -128,8 +156,12 @@
         </ul>
       </div>
     </div>
-    <p class="footer-note">&copy; 2026 مشروع مادة تصميم صفحات الويب، جامعة بابل. الموقع الرسمي للهيئة: src.edu.iq</p>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 مشروع مادة تصميم صفحات الويب، جامعة بابل. الموقع الرسمي للهيئة: src.edu.iq</p>
+      <p>الصور من <a href="https://github.com/Nrttt/uob-web-design-final-project#image-credits" target="_blank" rel="noopener">Wikimedia Commons</a> بتراخيص حرة</p>
+    </div>
   </footer>
+  <a class="to-top" id="to-top" href="#top" title="العودة إلى أعلى الصفحة">&uarr;</a>
   <script src="js/script.js"></script>
 </body>
 </html>

@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="topbar">
+  <header class="topbar" id="topbar">
     <div class="container topbar-row">
       <a class="brand" href="index.html">
         <img src="images/logo.svg" alt="شعار هيئة البحث العلمي" width="50" height="50">
@@ -27,19 +27,15 @@
     </div>
   </header>
   <main>
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-text">
-          <p class="label label-light">وزارة التعليم العالي والبحث العلمي</p>
-          <h1>علمٌ يصنع <span class="accent">مستقبل العراق</span></h1>
-          <p class="lead">تدعم هيئة البحث العلمي البحث والابتكار في المجالات الحيوية، وتحوّل المعرفة إلى حلول تطبيقية تخدم المجتمع وتحقق التنمية المستدامة.</p>
-          <div class="actions">
-            <a class="btn btn-gold" href="about.html">تعرّف على الهيئة</a>
-            <a class="btn btn-ghost" href="contact.html">تواصل معنا</a>
-          </div>
-        </div>
-        <div class="hero-image">
-          <img src="images/hero.svg" alt="رسم توضيحي لمجهر ودورق مختبر وذرة" width="480" height="400">
+    <section class="hero photo-section">
+      <div class="shade"></div>
+      <div class="container hero-content">
+        <p class="label label-light">وزارة التعليم العالي والبحث العلمي</p>
+        <h1>علمٌ يصنع مستقبل <span class="accent" id="hero-word">العراق</span></h1>
+        <p class="lead">تدعم هيئة البحث العلمي البحث والابتكار في المجالات الحيوية، وتحوّل المعرفة إلى حلول تطبيقية تخدم المجتمع وتحقق التنمية المستدامة.</p>
+        <div class="actions">
+          <a class="btn btn-gold" href="about.html">تعرّف على الهيئة</a>
+          <a class="btn btn-ghost" href="contact.html">تواصل معنا</a>
         </div>
       </div>
     </section>
@@ -59,34 +55,64 @@
         </div>
         <div class="cards">
           <article class="card">
-            <img src="images/icon-water.svg" alt="أيقونة البيئة والمياه والطاقة المتجددة" width="60" height="60">
-            <h3>البيئة والمياه والطاقة المتجددة</h3>
-            <p>تقنيات لحماية البيئة وإدارة الموارد المائية وتطوير مصادر الطاقة النظيفة.</p>
+            <div class="card-media">
+              <img class="card-photo" src="images/center-energy.jpg" alt="محطة طاقة شمسية في منطقة صحراوية" width="800" height="520">
+              <img class="card-icon" src="images/icon-energy.svg" alt="" width="54" height="54">
+            </div>
+            <div class="card-body">
+              <h3>البيئة والمياه والطاقة المتجددة</h3>
+              <p>تقنيات لحماية البيئة وإدارة الموارد المائية وتطوير مصادر الطاقة النظيفة.</p>
+            </div>
           </article>
           <article class="card">
-            <img src="images/icon-ict.svg" alt="أيقونة تكنولوجيا المعلومات والاتصالات" width="60" height="60">
-            <h3>تكنولوجيا المعلومات والاتصالات</h3>
-            <p>بحوث تطبيقية في الحوسبة والأنظمة الرقمية وتقنيات الاتصالات الحديثة.</p>
+            <div class="card-media">
+              <img class="card-photo" src="images/center-ict.jpg" alt="خوادم مضاءة باللون الأزرق داخل مركز بيانات" width="800" height="520">
+              <img class="card-icon" src="images/icon-ict.svg" alt="" width="54" height="54">
+            </div>
+            <div class="card-body">
+              <h3>تكنولوجيا المعلومات والاتصالات</h3>
+              <p>بحوث تطبيقية في الحوسبة والأنظمة الرقمية وتقنيات الاتصالات الحديثة.</p>
+            </div>
           </article>
           <article class="card">
-            <img src="images/icon-agriculture.svg" alt="أيقونة البحوث الزراعية" width="60" height="60">
-            <h3>البحوث الزراعية</h3>
-            <p>دراسات تدعم الإنتاج الزراعي والأمن الغذائي والزراعة المستدامة في العراق.</p>
+            <div class="card-media">
+              <img class="card-photo" src="images/center-agriculture.jpg" alt="حقل قمح ذهبي وقت الحصاد" width="800" height="520">
+              <img class="card-icon" src="images/icon-agriculture.svg" alt="" width="54" height="54">
+            </div>
+            <div class="card-body">
+              <h3>البحوث الزراعية</h3>
+              <p>دراسات تدعم الإنتاج الزراعي والأمن الغذائي والزراعة المستدامة في العراق.</p>
+            </div>
           </article>
           <article class="card">
-            <img src="images/icon-space.svg" alt="أيقونة علوم وتكنولوجيا الفضاء" width="60" height="60">
-            <h3>علوم وتكنولوجيا الفضاء</h3>
-            <p>بحوث في علوم الفضاء وتوظيف تقنياته لخدمة الاحتياجات الوطنية.</p>
+            <div class="card-media">
+              <img class="card-photo" src="images/center-space.jpg" alt="أقمار صناعية صغيرة تنطلق إلى مدار حول الأرض" width="800" height="520">
+              <img class="card-icon" src="images/icon-space.svg" alt="" width="54" height="54">
+            </div>
+            <div class="card-body">
+              <h3>علوم وتكنولوجيا الفضاء</h3>
+              <p>بحوث في علوم الفضاء وتوظيف تقنياته لخدمة الاحتياجات الوطنية.</p>
+            </div>
           </article>
           <article class="card">
-            <img src="images/icon-industry.svg" alt="أيقونة التطبيقات الصناعية والمواد" width="60" height="60">
-            <h3>التطبيقات الصناعية والمواد</h3>
-            <p>تكنولوجيا المواد وبحوث قابلة للتطبيق المباشر في الصناعة العراقية.</p>
+            <div class="card-media">
+              <img class="card-photo" src="images/center-materials.jpg" alt="باحثتان تعملان على مجهر إلكتروني لفحص المواد" width="800" height="520">
+              <img class="card-icon" src="images/icon-materials.svg" alt="" width="54" height="54">
+            </div>
+            <div class="card-body">
+              <h3>التطبيقات الصناعية والمواد</h3>
+              <p>تكنولوجيا المواد وبحوث قابلة للتطبيق المباشر في الصناعة العراقية.</p>
+            </div>
           </article>
           <article class="card">
-            <img src="images/icon-medical.svg" alt="أيقونة البحوث الطبية" width="60" height="60">
-            <h3>البحوث الطبية</h3>
-            <p>عمل علمي يهدف إلى تحسين الصحة العامة وطرق التشخيص والعلاج.</p>
+            <div class="card-media">
+              <img class="card-photo" src="images/center-medical.jpg" alt="باحث يحلل عينات في مختبر طبي" width="800" height="520">
+              <img class="card-icon" src="images/icon-medical.svg" alt="" width="54" height="54">
+            </div>
+            <div class="card-body">
+              <h3>البحوث الطبية</h3>
+              <p>عمل علمي يهدف إلى تحسين الصحة العامة وطرق التشخيص والعلاج.</p>
+            </div>
           </article>
         </div>
         <p class="section-action"><a class="btn btn-navy" href="about.html">عرض المراكز التسعة</a></p>
@@ -101,19 +127,28 @@
         </div>
         <div class="news">
           <article class="news-card">
-            <span class="tag">إنجاز علمي</span>
-            <h3>نشر بحث دولي في مجلات Elsevier</h3>
-            <p>حقق مركز تكنولوجيا البيئة والمياه والطاقة المتجددة إنجازاً علمياً بنشر بحث دولي في إحدى مجلات دار Elsevier العالمية.</p>
+            <img src="images/news-publication.jpg" alt="رفوف مكتبة تعرض مجلات علمية محكمة" width="800" height="520">
+            <div class="news-body">
+              <span class="tag">إنجاز علمي</span>
+              <h3>نشر بحث دولي في مجلات Elsevier</h3>
+              <p>حقق مركز تكنولوجيا البيئة والمياه والطاقة المتجددة إنجازاً علمياً بنشر بحث دولي في إحدى مجلات دار Elsevier العالمية.</p>
+            </div>
           </article>
           <article class="news-card">
-            <span class="tag">مؤتمرات</span>
-            <h3>المؤتمر السابع والعشرون للإبداع العراقي</h3>
-            <p>شارك المركز مشاركة علمية متميزة في المؤتمر والمعرض السابع والعشرين للإبداع والابتكار العراقي.</p>
+            <img src="images/news-conference.jpg" alt="حضور يتابعون جلسة في قاعة مؤتمر علمي" width="800" height="520">
+            <div class="news-body">
+              <span class="tag">مؤتمرات</span>
+              <h3>المؤتمر السابع والعشرون للإبداع العراقي</h3>
+              <p>شارك المركز مشاركة علمية متميزة في المؤتمر والمعرض السابع والعشرين للإبداع والابتكار العراقي.</p>
+            </div>
           </article>
           <article class="news-card">
-            <span class="tag">تعاون دولي</span>
-            <h3>حضور في مؤتمر بيئي دولي</h3>
-            <p>مثّل مدير مركز البحوث الزراعية رئيس الهيئة في مؤتمر بيئي دولي، ضمن مساعي الهيئة لتعزيز حضورها العلمي.</p>
+            <img src="images/news-environment.jpg" alt="توربينات رياح عند غروب الشمس" width="800" height="520">
+            <div class="news-body">
+              <span class="tag">تعاون دولي</span>
+              <h3>حضور في مؤتمر بيئي دولي</h3>
+              <p>مثّل مدير مركز البحوث الزراعية رئيس الهيئة في مؤتمر بيئي دولي، ضمن مساعي الهيئة لتعزيز حضورها العلمي.</p>
+            </div>
           </article>
         </div>
       </div>
@@ -137,7 +172,8 @@
         </ul>
       </div>
     </section>
-    <section class="cta">
+    <section class="cta photo-section">
+      <div class="shade"></div>
       <div class="container cta-row">
         <div>
           <h2>لديك فكرة بحثية أو مشروع شراكة؟</h2>
@@ -173,8 +209,12 @@
         </ul>
       </div>
     </div>
-    <p class="footer-note">&copy; 2026 مشروع مادة تصميم صفحات الويب، جامعة بابل. الموقع الرسمي للهيئة: src.edu.iq</p>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 مشروع مادة تصميم صفحات الويب، جامعة بابل. الموقع الرسمي للهيئة: src.edu.iq</p>
+      <p>الصور من <a href="https://github.com/Nrttt/uob-web-design-final-project#image-credits" target="_blank" rel="noopener">Wikimedia Commons</a> بتراخيص حرة</p>
+    </div>
   </footer>
+  <a class="to-top" id="to-top" href="#top" title="العودة إلى أعلى الصفحة">&uarr;</a>
   <script src="js/script.js"></script>
 </body>
 </html>
