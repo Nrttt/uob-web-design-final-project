@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact the Scientific Research Commission in Al-Jadriya, Baghdad, by phone or through our message form.">
+  <title>Contact | Scientific Research Commission</title>
+  <link rel="icon" href="images/logo.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:400,500,600,700,800">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-row">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="Scientific Research Commission logo" width="48" height="48">
+        <span class="brand-name">Scientific Research<span class="brand-sub">Commission</span></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button">Menu</button>
+      <nav class="main-nav" id="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="banner">
+      <div class="container">
+        <p class="label">Get in touch</p>
+        <h1>Let's talk about science</h1>
+        <p class="lead">Have a question about our centers, our research or working together? Send us a message or give us a call.</p>
+      </div>
+    </section>
+    <section class="section soft">
+      <div class="container contact-grid">
+        <form class="contact-form" id="contact-form" action="#" method="POST">
+          <h2>Send a message</h2>
+          <div class="field" id="name-field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Ali Hussein" maxlength="50" autocomplete="name">
+            <small class="error" id="name-error"></small>
+          </div>
+          <div class="field" id="email-field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="ali.hussein@example.com" autocomplete="email">
+            <small class="error" id="email-error"></small>
+          </div>
+          <div class="field" id="subject-field">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Research cooperation" maxlength="100">
+            <small class="error" id="subject-error"></small>
+          </div>
+          <div class="field" id="message-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" maxlength="1000" placeholder="Write your message here"></textarea>
+            <small class="error" id="message-error"></small>
+          </div>
+          <button class="btn btn-navy" type="submit">Send message</button>
+          <p class="success" id="success"></p>
+        </form>
+        <aside class="contact-info">
+          <h2>Contact details</h2>
+          <dl>
+            <dt>Address</dt>
+            <dd>Scientific Research Commission<br>Al-Jadriya, Baghdad, Iraq</dd>
+            <dt>Phone</dt>
+            <dd><a href="tel:+9647705634987">+964 770 563 4987</a></dd>
+            <dt>Website</dt>
+            <dd><a href="https://src.edu.iq" target="_blank" rel="noopener">src.edu.iq</a></dd>
+            <dt>Facebook</dt>
+            <dd><a href="https://www.facebook.com/share/1BUmSikDE1/" target="_blank" rel="noopener">Official page</a></dd>
+          </dl>
+          <a class="btn btn-gold" href="https://www.google.com/maps/search/Scientific+Research+Commission+Al-Jadriya+Baghdad" target="_blank" rel="noopener">Open in Google Maps</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>Scientific Research Commission</h2>
+        <p>Supporting research and innovation for a stronger, more sustainable Iraq.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Get in touch</h3>
+        <p>Al-Jadriya, Baghdad, Iraq</p>
+        <p><a href="tel:+9647705634987">+964 770 563 4987</a></p>
+        <p><a href="https://src.edu.iq" target="_blank" rel="noopener">src.edu.iq</a></p>
+      </div>
+    </div>
+    <p class="footer-note">&copy; 2026 Web Page Design course project, University of Babylon. Official website: src.edu.iq</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
