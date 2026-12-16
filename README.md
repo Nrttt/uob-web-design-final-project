@@ -4,7 +4,7 @@ Final project for the **Web Page Design** course, College of Information Technol
 
 A three-page responsive website for the Scientific Research Commission (Ministry of Higher Education and Scientific Research, Iraq), built with HTML5, CSS and JavaScript.
 
-**Live site:** https://nrttt.github.io/uob-web-design-final-project/
+**Live site:** http://theupperhand.me/uob-web-design-final-project/
 
 ## Pages
 
