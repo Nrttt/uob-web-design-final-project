@@ -4,26 +4,26 @@ var mainNav = document.getElementById("main-nav");
 function toggleMenu() {
   if (mainNav.getAttribute("class") === "main-nav") {
     mainNav.setAttribute("class", "main-nav open");
-    menuButton.innerHTML = "Close";
+    menuButton.innerHTML = "إغلاق";
   } else {
     mainNav.setAttribute("class", "main-nav");
-    menuButton.innerHTML = "Menu";
+    menuButton.innerHTML = "القائمة";
   }
 }
 menuButton.addEventListener("click", toggleMenu);
 var form = document.getElementById("contact-form");
 function getError(id, value) {
   if (value.length === 0 || /^\s+$/.exec(value)) {
-    return "This field is required.";
+    return "هذا الحقل مطلوب.";
   }
   if (id === "name" && value.length < 3) {
-    return "Your name should be at least 3 characters.";
+    return "يجب أن يتكون الاسم من 3 أحرف على الأقل.";
   }
   if (id === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.exec(value)) {
-    return "Please enter a valid email address.";
+    return "يرجى إدخال بريد إلكتروني صحيح.";
   }
   if (id === "message" && value.length < 10) {
-    return "Your message should be at least 10 characters.";
+    return "يجب أن تتكون الرسالة من 10 أحرف على الأقل.";
   }
   return "";
 }
@@ -50,7 +50,7 @@ function sendMessage() {
   success.innerHTML = "";
   if (isValid) {
     var name = document.getElementById("name").value;
-    var text = document.createTextNode("Thank you, " + name + ". Your message is valid. This is a demo form, so nothing was sent.");
+    var text = document.createTextNode("شكراً لك يا " + name + "، تم التحقق من رسالتك بنجاح. هذا نموذج تجريبي، لذلك لم تُرسل الرسالة فعلياً.");
     success.appendChild(text);
     success.setAttribute("class", "success show");
     form.reset();
@@ -59,6 +59,15 @@ function sendMessage() {
   }
   return false;
 }
+function recheckFields() {
+  var fields = ["name", "email", "subject", "message"];
+  for (var i = 0; i < fields.length; i++) {
+    if (document.getElementById(fields[i] + "-field").getAttribute("class") === "field invalid") {
+      checkField(fields[i]);
+    }
+  }
+}
 if (form) {
   form.onsubmit = sendMessage;
+  form.addEventListener("input", recheckFields);
 }

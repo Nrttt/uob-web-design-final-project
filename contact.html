@@ -1,27 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Contact the Scientific Research Commission in Al-Jadriya, Baghdad, by phone or through our message form.">
-  <title>Contact | Scientific Research Commission</title>
+  <meta name="description" content="تواصل مع هيئة البحث العلمي في الجادرية، بغداد، عبر الهاتف أو نموذج المراسلة.">
+  <title>اتصل بنا | هيئة البحث العلمي</title>
   <link rel="icon" href="images/logo.svg">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:400,500,600,700,800">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Cairo:600,700,800|Tajawal:400,500,700">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="topbar">
     <div class="container topbar-row">
       <a class="brand" href="index.html">
-        <img src="images/logo.svg" alt="Scientific Research Commission logo" width="48" height="48">
-        <span class="brand-name">Scientific Research<span class="brand-sub">Commission</span></span>
+        <img src="images/logo.svg" alt="شعار هيئة البحث العلمي" width="50" height="50">
+        <span class="brand-name">هيئة البحث العلمي<span class="brand-sub">وزارة التعليم العالي والبحث العلمي</span></span>
       </a>
-      <button class="menu-toggle" id="menu-toggle" type="button">Menu</button>
+      <button class="menu-toggle" id="menu-toggle" type="button">القائمة</button>
       <nav class="main-nav" id="main-nav">
         <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html" class="active">Contact</a></li>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html" class="active">اتصل بنا</a></li>
         </ul>
       </nav>
     </div>
@@ -29,77 +29,83 @@
   <main>
     <section class="banner">
       <div class="container">
-        <p class="label">Get in touch</p>
-        <h1>Let's talk about science</h1>
-        <p class="lead">Have a question about our centers, our research or working together? Send us a message or give us a call.</p>
+        <p class="label label-light">تواصل معنا</p>
+        <h1>يسعدنا أن نسمع منك</h1>
+        <p class="lead">لديك سؤال عن مراكزنا أو بحوثنا أو فرص التعاون؟ أرسل لنا رسالة أو اتصل بنا مباشرة.</p>
       </div>
     </section>
     <section class="section soft">
       <div class="container contact-grid">
         <form class="contact-form" id="contact-form" action="#" method="POST">
-          <h2>Send a message</h2>
+          <h2>أرسل رسالة</h2>
+          <p class="form-intro">املأ الحقول الآتية وسنرد عليك في أقرب وقت.</p>
           <div class="field" id="name-field">
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" placeholder="Ali Hussein" maxlength="50" autocomplete="name">
+            <label for="name">الاسم الكامل</label>
+            <input type="text" id="name" name="name" placeholder="علي حسين" maxlength="50" autocomplete="name">
             <small class="error" id="name-error"></small>
           </div>
           <div class="field" id="email-field">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" placeholder="ali.hussein@example.com" autocomplete="email">
+            <label for="email">البريد الإلكتروني</label>
+            <input type="email" id="email" name="email" placeholder="ali.hussein@example.com" maxlength="80" autocomplete="email" dir="ltr">
             <small class="error" id="email-error"></small>
           </div>
           <div class="field" id="subject-field">
-            <label for="subject">Subject</label>
-            <input type="text" id="subject" name="subject" placeholder="Research cooperation" maxlength="100">
+            <label for="subject">الموضوع</label>
+            <input type="text" id="subject" name="subject" placeholder="تعاون بحثي" maxlength="100">
             <small class="error" id="subject-error"></small>
           </div>
           <div class="field" id="message-field">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="6" maxlength="1000" placeholder="Write your message here"></textarea>
+            <label for="message">الرسالة</label>
+            <textarea id="message" name="message" rows="6" maxlength="1000" placeholder="اكتب رسالتك هنا"></textarea>
             <small class="error" id="message-error"></small>
           </div>
-          <button class="btn btn-navy" type="submit">Send message</button>
+          <button class="btn btn-navy" type="submit">إرسال الرسالة</button>
           <p class="success" id="success"></p>
         </form>
         <aside class="contact-info">
-          <h2>Contact details</h2>
+          <h2>معلومات التواصل</h2>
           <dl>
-            <dt>Address</dt>
-            <dd>Scientific Research Commission<br>Al-Jadriya, Baghdad, Iraq</dd>
-            <dt>Phone</dt>
-            <dd><a href="tel:+9647705634987">+964 770 563 4987</a></dd>
-            <dt>Website</dt>
+            <dt>العنوان</dt>
+            <dd>هيئة البحث العلمي<br>الجادرية، بغداد، العراق</dd>
+            <dt>الهاتف</dt>
+            <dd><a href="tel:+9647705634987" dir="ltr">+964 770 563 4987</a></dd>
+            <dt>الموقع الإلكتروني</dt>
             <dd><a href="https://src.edu.iq" target="_blank" rel="noopener">src.edu.iq</a></dd>
-            <dt>Facebook</dt>
-            <dd><a href="https://www.facebook.com/share/1BUmSikDE1/" target="_blank" rel="noopener">Official page</a></dd>
+            <dt>فيسبوك</dt>
+            <dd><a href="https://www.facebook.com/share/1BUmSikDE1/" target="_blank" rel="noopener">الصفحة الرسمية</a></dd>
           </dl>
-          <a class="btn btn-gold" href="https://www.google.com/maps/search/Scientific+Research+Commission+Al-Jadriya+Baghdad" target="_blank" rel="noopener">Open in Google Maps</a>
+          <a class="btn btn-gold" href="https://www.google.com/maps/search/Scientific+Research+Commission+Al-Jadriya+Baghdad" target="_blank" rel="noopener">الموقع على خرائط Google</a>
         </aside>
       </div>
     </section>
   </main>
   <footer class="footer">
     <div class="container footer-grid">
-      <div>
-        <h2>Scientific Research Commission</h2>
-        <p>Supporting research and innovation for a stronger, more sustainable Iraq.</p>
+      <div class="footer-about">
+        <a class="brand" href="index.html">
+          <img src="images/logo.svg" alt="شعار هيئة البحث العلمي" width="46" height="46">
+          <span class="brand-name">هيئة البحث العلمي</span>
+        </a>
+        <p>نؤمن بأن البحث العلمي هو الطريق إلى عراق أقوى، وندعم الباحثين لتحويل أفكارهم إلى حلول تخدم المجتمع.</p>
       </div>
       <div>
-        <h3>Explore</h3>
+        <h3>روابط سريعة</h3>
         <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html">اتصل بنا</a></li>
         </ul>
       </div>
       <div>
-        <h3>Get in touch</h3>
-        <p>Al-Jadriya, Baghdad, Iraq</p>
-        <p><a href="tel:+9647705634987">+964 770 563 4987</a></p>
-        <p><a href="https://src.edu.iq" target="_blank" rel="noopener">src.edu.iq</a></p>
+        <h3>تواصل معنا</h3>
+        <ul>
+          <li>الجادرية، بغداد، العراق</li>
+          <li><a href="tel:+9647705634987" dir="ltr">+964 770 563 4987</a></li>
+          <li><a href="https://src.edu.iq" target="_blank" rel="noopener">src.edu.iq</a></li>
+        </ul>
       </div>
     </div>
-    <p class="footer-note">&copy; 2026 Web Page Design course project, University of Babylon. Official website: src.edu.iq</p>
+    <p class="footer-note">&copy; 2026 مشروع مادة تصميم صفحات الويب، جامعة بابل. الموقع الرسمي للهيئة: src.edu.iq</p>
   </footer>
   <script src="js/script.js"></script>
 </body>
